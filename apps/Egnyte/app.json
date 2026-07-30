@@ -1,0 +1,19 @@
+{
+  "Name": "Egnyte",
+  "DisplayName": "Egnyte Desktop App",
+  "WingetPackageId": "Egnyte.EgnyteDesktopApp",
+  "Publisher": "Egnyte",
+  "Description": "Egnyte Desktop application for file sync and sharing.",
+  "InstallerType": "MSI",
+  "SourceUri": "https://egnyte-cdn.egnyte.com/egnytedrive/win/en-us/4.4.1/EgnyteDesktopApp_4.4.1_198.msi",
+  "SetupFileName": "EgnyteDesktopApp_4.4.1_198.msi",
+  "Architecture": "x64",
+  "InstallArguments": "/qn ED_UPDATE_ON_BOOT=1",
+  "MinimumSupportedWindowsRelease": "W10_1809",
+  "Category": "Productivity",
+  "InformationURL": "https://www.egnyte.com",
+  "PrivacyURL": "https://www.egnyte.com/privacy",
+  "AssignmentGroupName": "SG-Intune-App-Egnyte-Pilot",
+  "InstallExperience": "system",
+  "RestartBehavior": "suppress"
+}
