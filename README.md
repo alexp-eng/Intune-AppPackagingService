@@ -1,4 +1,4 @@
-# Intune App Factory - NetCov Infrastructure Team
+# Intune-AppPackagingService
 v1.0.0
 ## Overview
 
